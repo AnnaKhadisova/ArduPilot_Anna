@@ -1,8 +1,4 @@
 AntennaTracker
-
-Mike McCauley
-2014-03-05
-
 This is the ardupilot AntennaTracker
 
 This software, combined with appropriate hardware, can be used to cause a
